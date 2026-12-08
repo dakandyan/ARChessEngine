@@ -1,4 +1,8 @@
 # Chess Cam
+```https://youtu.be/UuM6soe1NFg```
+video for final project
+
+
 
 Play chess against Leela Chess Zero on a wooden board drawn over your webcam feed. You play White. Point at one of your pieces, pinch your thumb and index finger together, move to the destination, then open your hand. Mouse dragging also works.
 

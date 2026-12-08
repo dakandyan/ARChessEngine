@@ -1,0 +1,12 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python.terminal.executeInFileDir": true,
+  "files.exclude": {
+    "**/.venv": true,
+    "**/.runtime": true,
+    "**/.runtime-bin": true,
+    "**/.uv-cache": true,
+    "**/__pycache__": true,
+    "**/.pytest_cache": true
+  }
+}

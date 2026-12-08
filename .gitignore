@@ -1,0 +1,10 @@
+.venv/
+.runtime/
+.runtime-bin/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+assets/models/
+assets/engine/
+*.log
+assets/manifest.json
